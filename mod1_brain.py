@@ -18,8 +18,7 @@ if not api_key:
     console.print("[bold red]ERROR:[/bold red] GEMINI_API_KEY no encontrada en el archivo .env")
 
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel('gemini-1.5-pro')
-
+model = genai.GenerativeModel('gemini-3.1-pro')
 MEMORY_FILE = "base_de_conocimiento.json"
 
 def read_file(path):

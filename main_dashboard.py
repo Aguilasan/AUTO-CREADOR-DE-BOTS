@@ -70,7 +70,7 @@ class AutoQuantDashboard:
         
         layout["body"].update(Panel(body_content, title="Memoria Global y Logs", border_style="green"))
         
-        layout["footer"].update(Panel(Align.center("Arquitecto: Santiago | Modelo: Gemini 1.5 Pro"), style="dim"))
+        layout["footer"].update(Panel(Align.center("Arquitecto: Santiago | Modelo: Gemini 3.1 Pro"), style="dim"))
         return layout
 
 def run_workflow(dashboard):
