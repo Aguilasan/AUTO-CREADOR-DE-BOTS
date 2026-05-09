@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+reporte_mnq.json
+AutoQuantStrategy.cs
+log.txt
+base_de_conocimiento.json
