@@ -1,0 +1,28 @@
+# Blueprint de Estrategia Cuantitativa
+# Versión 1.0 - AUTO-QUANT NT8
+
+Concepto_Base: "Reversión a la media con RSI y Bandas de Bollinger"
+Activo: "MNQ (Micro Nasdaq 100)"
+Marco_Temporal: "1 Minuto"
+
+Parametros_Entrada:
+  RSI_Periodo: 14
+  RSI_Sobrecompra: 70
+  RSI_Sobreventa: 30
+  Bollinger_Periodo: 20
+  Bollinger_Desviacion: 2.0
+
+Reglas_Entrada:
+  Compra: "Precio toca banda inferior de Bollinger Y RSI < 30"
+  Venta: "Precio toca banda superior de Bollinger Y RSI > 70"
+
+Reglas_Gestion_Riesgo:
+  Stop_Loss_Ticks: 40
+  Take_Profit_Ticks: 80
+  Trailing_Stop: "Activar tras 40 ticks de beneficio"
+  Max_Drawdown_Diario: 500
+
+Targets_Backtest:
+  Target_WinRate: 0.60
+  Target_ProfitFactor: 1.5
+  Min_Trades_Mes: 20
